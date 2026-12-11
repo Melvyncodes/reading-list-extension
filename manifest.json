@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Reading Shelf",
+  "version": "1.0.0",
+  "description": "Keep a private list of articles to read.",
+  "action": {
+    "default_popup": "index.html"
+  }
+}
