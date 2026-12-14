@@ -1,3 +1,27 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reading Shelf</title><link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs"></script></head>
-<body><main><h1>Reading Shelf</h1><p>Paste an article address to keep it in this browser.</p><form id="entry"><label>Article URL <input id="url" type="url" required placeholder="https://example.org/story"></label><button>Save article</button></form><ul id="shelf" aria-label="Saved articles"></ul><p role="status" id="status"></p></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reading Shelf</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main>
+    <header><h1>Reading Shelf</h1><p>Save an article to read later. Links stay in this browser.</p></header>
+    <form id="entry">
+      <label for="url">Article URL</label>
+      <div class="capture"><input id="url" type="url" required placeholder="https://example.org/story"><button>Save article</button></div>
+    </form>
+    <p role="status" id="status"></p>
+    <section aria-labelledby="library">
+      <div class="library-top"><h2 id="library">Your shelf</h2><span id="count"></span></div>
+      <label for="search">Search saved articles</label>
+      <input id="search" type="search" placeholder="Search by domain or URL">
+      <p id="empty"></p>
+      <ul id="shelf" aria-label="Saved articles"></ul>
+    </section>
+  </main>
+</body>
+</html>

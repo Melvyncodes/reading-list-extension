@@ -24,3 +24,7 @@ Try saving https://EXAMPLE.org and then https://example.org/. Expect one row and
 How I might explain it
 "I can trace a pasted address from the form through a URL check into the browser's saved list. The extension reuses the same interface as the website."
 
+
+## Design reference
+
+[linkding](https://github.com/sissbruecker/linkding) informed the searchable bookmark list and item-level controls. The shelf uses a compact, locally stored list with domain labels for the extension popup.

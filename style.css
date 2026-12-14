@@ -1,9 +1,25 @@
-* { box-sizing: border-box }
-body { background: #f7f5ec; color: #193e37; font: 1rem/1.55 system-ui; margin: 0; min-width: 300px }
-main { max-width: 40rem; margin: auto; padding: 2rem }
-h1 { font-family: Georgia, serif; line-height: 1.1 }
-label { display: block; margin: 1rem 0 }
-input, select, button { font: inherit; padding: .4rem .65rem; max-width: 100% }
-button { background: #19574b; color: white; border-radius: .3rem; cursor: pointer }
-li { margin: .75rem 0; overflow-wrap: anywhere }
-a { color: #134e82; margin-right: .6rem }
+* { box-sizing: border-box; }
+:root { font: 15px/1.5 system-ui, sans-serif; color: #34231f; background: #fcf6ed; }
+body { margin: 0; }
+main { max-width: 43rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
+header { padding: 1.25rem 0; border-block: 2px solid #743c29; }
+h1 { margin: 0; font: 700 clamp(2rem, 8vw, 4rem)/1.05 Georgia, serif; letter-spacing: -.04em; }
+header p { margin: .55rem 0 0; color: #71544a; }
+form { margin-top: 1.5rem; }
+label { display: block; margin-bottom: .35rem; font-weight: 650; }
+.capture { display: flex; gap: .5rem; }
+input, button { font: inherit; border-radius: .35rem; padding: .65rem .8rem; }
+input { min-width: 0; width: 100%; color: inherit; background: #fffdfa; border: 1px solid #a6877b; }
+button { background: #8b3b26; color: white; border: 1px solid transparent; cursor: pointer; font-weight: 650; white-space: nowrap; }
+:focus-visible { outline: 2px solid #8b3b26; outline-offset: 3px; }
+#status { color: #73361f; min-height: 1.4em; margin: .5rem 0 1rem; }
+.library-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+h2 { font: 650 1.55rem Georgia, serif; margin: .75rem 0; }
+#count, #empty, small { color: #71544a; }
+#shelf { list-style: none; padding: 0; margin: .7rem 0 0; }
+#shelf li { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; gap: .85rem; border-bottom: 1px solid #dbc5b7; }
+#shelf li div { min-width: 0; }
+a, small { display: block; overflow-wrap: anywhere; }
+a { color: #762f1c; font-weight: 650; }
+.remove { color: #762f1c; background: transparent; border-color: #bca094; font-size: .8rem; padding: .4rem .5rem; }
+@media (max-width: 330px) { .capture { display: grid; } }
