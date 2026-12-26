@@ -64,3 +64,12 @@ search.addEventListener('input', render);
 try { articles = readShelf(localStorage.getItem(key)); }
 catch (error) { status.textContent = error.message; }
 render();
+
+window.addEventListener('storage',event=>{
+ if(event.key!==key&&event.key!==null)return;
+ try{
+   articles=readShelf(localStorage.getItem(key));
+   render();
+   status.textContent='Shelf updated in another tab.';
+ }catch(error){status.textContent=error.message;}
+});
