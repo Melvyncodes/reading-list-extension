@@ -1,35 +1,44 @@
 * { box-sizing: border-box; }
-:root { font: 15px/1.5 system-ui, sans-serif; color: #34231f; background: #fcf6ed; }
+:root { font: 15px/1.5 system-ui, sans-serif; color: #3B2418; background: #F2E8DA; }
 body { margin: 0; }
 main { max-width: 43rem; margin: auto; padding: clamp(1rem, 5vw, 3rem); }
-header { padding: 1.25rem 0; border-block: 2px solid #743c29; }
+header { padding: 1.25rem 0; border-block: 2px solid #694F40; }
 h1 { margin: 0; font: 700 clamp(2rem, 8vw, 4rem)/1.05 Georgia, serif; letter-spacing: -.04em; }
-header p { margin: .55rem 0 0; color: #71544a; }
+header p { margin: .55rem 0 0; color: #694F40; }
 form { margin-top: 1.5rem; }
 label { display: block; margin-bottom: .35rem; font-weight: 650; }
 .capture { display: flex; gap: .5rem; }
 input, button { font: inherit; border-radius: .35rem; padding: .65rem .8rem; }
-input { min-width: 0; width: 100%; color: inherit; background: #fffdfa; border: 1px solid #a6877b; }
-button { background: #8b3b26; color: white; border: 1px solid transparent; cursor: pointer; font-weight: 650; white-space: nowrap; }
-:focus-visible { outline: 2px solid #8b3b26; outline-offset: 3px; }
-#status { color: #73361f; min-height: 1.4em; margin: .5rem 0 1rem; }
+input { min-width: 0; width: 100%; color: inherit; background: #FFFDF8; border: 1px solid #896E5B; }
+button { background: #3B2418; color: #FFFDF8; border: 1px solid transparent; cursor: pointer; font-weight: 650; white-space: nowrap; }
+:focus-visible { outline: 2px solid #3B2418; outline-offset: 3px; }
+#status { color: #694F40; min-height: 1.4em; margin: .5rem 0 1rem; }
 .library-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
 h2 { font: 650 1.55rem Georgia, serif; margin: .75rem 0; }
-#count, #empty, small { color: #71544a; }
+#count, #empty, small { color: #694F40; }
 #shelf { list-style: none; padding: 0; margin: .7rem 0 0; }
-#shelf li { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; gap: .85rem; border-bottom: 1px solid #dbc5b7; }
+#shelf li { display: flex; align-items: center; justify-content: space-between; padding: .8rem 0; gap: .85rem; border-bottom: 1px solid #CBB9A6; }
 #shelf li div { min-width: 0; }
 a, small { display: block; overflow-wrap: anywhere; }
-a { color: #762f1c; font-weight: 650; }
-.remove { color: #762f1c; background: transparent; border-color: #bca094; font-size: .8rem; padding: .4rem .5rem; }
+a { color: #28527C; font-weight: 650; }
+.remove { color: #28527C; background: transparent; border-color: #CBB9A6; font-size: .8rem; padding: .4rem .5rem; }
 @media (max-width: 330px) { .capture { display: grid; } }
 
 
 /* Sync the reading shelf across open tabs and improve link scanning */
-#shelf li{padding-block:1rem;align-items:center}#shelf a{text-underline-offset:.25em;overflow-wrap:anywhere}#shelf small{font-variant:small-caps;letter-spacing:.045em}.remove:focus-visible{outline-color:#702519}#search{font-size:1rem}
+#shelf li{padding-block:1rem;align-items:center}#shelf a{text-underline-offset:.25em;overflow-wrap:anywhere}#shelf small{font-variant:small-caps;letter-spacing:.045em}.remove:focus-visible{outline-color:#3B2418}#search{font-size:1rem}
 :where(h1,h2,h3){text-wrap:balance}
 :where(button,summary,a,input,textarea,select):focus-visible{outline:3px solid currentColor;outline-offset:3px}
 :where(button,select,summary){cursor:pointer}
 :where(button:disabled,select:disabled){cursor:default}
 @media(max-width:40rem){main,fieldset,section,article,form,form>*{min-width:0}h1,h2,h3,p,li,dd{overflow-wrap:anywhere}input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px;max-width:100%}button,summary{min-height:44px}}
 @media(prefers-reduced-motion:no-preference){button:not(:disabled){transition:filter .16s ease,box-shadow .16s ease}button:not(:disabled):hover{filter:brightness(1.08);box-shadow:0 2px 7px #0002}}
+
+/* Brown, cream and baby blue */
+.capture button{background:#8EC5FF;color:#3B2418;border:1px solid #3B2418}
+#shelf li{border-inline-start:4px solid #8EC5FF;padding-inline-start:1rem}
+#shelf li:hover{background:#FFFDF8}
+#count{background:#8EC5FF;color:#3B2418;padding:.2rem .65rem;border-radius:2rem}
+@media screen {
+  :is(button,a,select,input,textarea,summary):focus-visible { outline: 3px solid #3B2418; outline-offset: 3px; box-shadow: 0 0 0 3px #FFFDF8; }
+}
